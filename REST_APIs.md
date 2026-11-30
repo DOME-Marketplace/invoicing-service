@@ -1,6 +1,6 @@
 # Invoicing Service
 
-**Version:** 2.1.1  
+**Version:** 2.1.2  
 **Description:** Swagger REST APIs for the invoicing-service software  
 
 
